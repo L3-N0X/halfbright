@@ -42,7 +42,7 @@ dependencies {
 	implementation(project(":common"))
 	add("shadowBundle", project(":common"))
 
-	compileOnly("net.caffeinemc:sodium-neoforge-api:0.8.12+mc26.1.2")
+	compileOnly("net.caffeinemc:sodium-neoforge-api:0.9.2+mc26.3")
 }
 
 tasks.processResources {

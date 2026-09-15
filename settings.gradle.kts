@@ -21,4 +21,6 @@ rootProject.name = "halfbright"
 
 include("common")
 include("fabric")
-include("neoforge")
+// TODO: Re-enable once NeoForge publishes a 26.3 build (maven.neoforged.net has none yet)
+// and bump neoforge_version in gradle.properties.
+// include("neoforge")
