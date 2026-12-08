@@ -194,7 +194,7 @@ public class LightmapMixin {
                 }
             }
 
-            commandEncoder.writeToTexture(this.texture, image);
+            image.writeToGpuTexture(commandEncoder, this.texture);
             image.close();
 
             // 3. Rotate UBO

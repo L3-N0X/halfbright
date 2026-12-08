@@ -4,10 +4,10 @@ import org.gradle.api.plugins.JavaPluginExtension
 
 plugins {
 	id("architectury-plugin") version "3.5.170"
-	id("dev.architectury.loom") version "1.17.493" apply false
-	id("org.jetbrains.kotlin.jvm") version "2.4.20" apply false
+	id("dev.architectury.loom") version "1.17.495" apply false
+	id("org.jetbrains.kotlin.jvm") version "2.5.0" apply false
 	id("com.gradleup.shadow") version "8.3.6" apply false
-	id("net.neoforged.moddev") version "2.0.148" apply false
+	id("net.neoforged.moddev") version "2.0.150" apply false
 	id("me.modmuss50.mod-publish-plugin") version "2.0.0" apply false
 }
 

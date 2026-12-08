@@ -35,7 +35,7 @@ dependencies {
 	implementation(project(":common"))
 	add("shadowBundle", project(":common"))
 
-	compileOnly("net.caffeinemc:sodium-fabric-api:0.9.2+mc26.3")
+	compileOnly("net.caffeinemc:sodium-fabric-api:0.9.4+mc26.4")
 }
 
 tasks.processResources {
