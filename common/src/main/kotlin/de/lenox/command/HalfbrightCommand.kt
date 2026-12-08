@@ -7,8 +7,8 @@ import net.minecraft.commands.CommandSourceStack
 import net.minecraft.commands.Commands
 import net.minecraft.network.chat.Component
 
-import com.mojang.brigadier.arguments.FloatArgumentType.floatArg
-import com.mojang.brigadier.arguments.FloatArgumentType.getFloat
+import net.minecraft.commands.arguments.FloatArgument.floatArg
+import net.minecraft.commands.arguments.FloatArgument.getFloat
 
 object HalfbrightCommand {
     fun register(dispatcher: CommandDispatcher<CommandSourceStack>) {
